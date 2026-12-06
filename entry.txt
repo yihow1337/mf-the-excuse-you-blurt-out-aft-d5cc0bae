@@ -1,0 +1,1 @@
+One row. I deleted ONE row. Whoever put ON DELETE CASCADE on users owes me an apology.
